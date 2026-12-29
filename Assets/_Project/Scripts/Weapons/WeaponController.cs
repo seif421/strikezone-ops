@@ -148,11 +148,21 @@ namespace Strikezone.Weapons
             InitializeLoadout(zombiesStartingLoadout);
         }
 
+        private static bool HasAnyValidFirearm(WeaponData[] arr)
+        {
+            if (arr == null || arr.Length == 0) return false;
+            for (int i = 0; i < arr.Length; i++)
+            {
+                if (arr[i] != null && arr[i].category != WeaponCategory.FragGrenade) return true;
+            }
+            return false;
+        }
+
         public void InitializeLoadout(bool zombiesPistolStart)
         {
             _slots.Clear();
 
-            if (defaultLoadout == null || defaultLoadout.Length == 0)
+            if (!HasAnyValidFirearm(defaultLoadout))
             {
                 defaultLoadout = BuildRuntimeFallbackCatalog();
             }

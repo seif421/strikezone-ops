@@ -9816,11 +9816,12 @@ MonoBehaviour:
   selectedMode: 0
   localPlayer: {fileID: 1732620334}
   weaponCatalog:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 11400000, guid: 6fbcae5ffe584464aa4556b3023db8d3, type: 2}
+  - {fileID: 11400000, guid: a36d4efa3229eea49947352c0254488f, type: 2}
+  - {fileID: 11400000, guid: 13ea0e2ea28dbf44e8af211b267b841f, type: 2}
+  - {fileID: 11400000, guid: 364e13539c75996448db136b3fefc870, type: 2}
+  - {fileID: 11400000, guid: af07d195728cdcb4d86f7dc90df5773b, type: 2}
+  - {fileID: 11400000, guid: 55149ce5822cd354f9a1e853cda33f09, type: 2}
   alphaSpawnPoints:
   - {fileID: 1359773943}
   - {fileID: 937838565}
@@ -10980,7 +10981,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3971b16a0a226354fbbcd5f565974095, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Strikezone.Weapons.GrenadeThrower
-  fragWeaponData: {fileID: 0}
+  fragWeaponData: {fileID: 11400000, guid: 55149ce5822cd354f9a1e853cda33f09, type: 2}
   startingGrenades: 2
   maxGrenades: 4
   throwVelocity: 19.5
@@ -11001,11 +11002,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Strikezone.Weapons.WeaponController
   defaultLoadout:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 11400000, guid: 6fbcae5ffe584464aa4556b3023db8d3, type: 2}
+  - {fileID: 11400000, guid: a36d4efa3229eea49947352c0254488f, type: 2}
+  - {fileID: 11400000, guid: 13ea0e2ea28dbf44e8af211b267b841f, type: 2}
+  - {fileID: 11400000, guid: 364e13539c75996448db136b3fefc870, type: 2}
+  - {fileID: 11400000, guid: af07d195728cdcb4d86f7dc90df5773b, type: 2}
+  - {fileID: 11400000, guid: 55149ce5822cd354f9a1e853cda33f09, type: 2}
   firstPersonWeaponMount: {fileID: 472936481}
   thirdPersonWeaponMount: {fileID: 434953631}
   hitmarkerClip: {fileID: 8300000, guid: 83ca73737f954fd44835246182dd08d1, type: 3}

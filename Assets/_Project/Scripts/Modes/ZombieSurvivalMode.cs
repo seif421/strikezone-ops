@@ -252,7 +252,7 @@ namespace Strikezone.Modes
 
         private void SpawnZombiesEconomyStations()
         {
-            WeaponData[] catalog = _manager.WeaponCatalog;
+            WeaponData[] catalog = _manager.GetFirearmCatalog();
             if (catalog == null || catalog.Length == 0) return;
 
             // 4 Glowing Wall-Buys across ruined city facades

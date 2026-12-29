@@ -89,7 +89,7 @@ namespace Strikezone.Modes
                 }
             }
 
-            if (weaponCatalog == null || weaponCatalog.Length == 0)
+            if (!HasValidWeapons(weaponCatalog))
             {
                 weaponCatalog = WeaponController.BuildRuntimeFallbackCatalog();
             }
@@ -307,7 +307,7 @@ namespace Strikezone.Modes
             botObj.AddComponent<NavMeshAgent>();
 
             TacticalBotAI bot = botObj.AddComponent<TacticalBotAI>();
-            WeaponData gun = weaponCatalog[UnityEngine.Random.Range(0, Mathf.Min(4, weaponCatalog.Length))];
+            WeaponData gun = PickBotFirearm();
             bot.ConfigureBot(id, callsign, team, gun, operatorModelPrefab);
             bot.OnBotKilled += HandleBotKilled;
 
@@ -563,6 +563,42 @@ namespace Strikezone.Modes
                 new Vector3(18f, 0f, 12f)
             };
             return tacticalWaypoints[UnityEngine.Random.Range(0, tacticalWaypoints.Length)];
+        }
+
+        private static bool HasValidWeapons(WeaponData[] catalog)
+        {
+            if (catalog == null || catalog.Length == 0) return false;
+            for (int i = 0; i < catalog.Length; i++)
+            {
+                if (catalog[i] != null && catalog[i].category != WeaponCategory.FragGrenade) return true;
+            }
+            return false;
+        }
+
+        public WeaponData[] GetFirearmCatalog()
+        {
+            var list = new List<WeaponData>();
+            if (weaponCatalog != null)
+            {
+                for (int i = 0; i < weaponCatalog.Length; i++)
+                {
+                    if (weaponCatalog[i] != null && weaponCatalog[i].category != WeaponCategory.FragGrenade)
+                    {
+                        list.Add(weaponCatalog[i]);
+                    }
+                }
+            }
+            if (list.Count == 0)
+            {
+                list.AddRange(WeaponController.BuildRuntimeFallbackCatalog());
+            }
+            return list.ToArray();
+        }
+
+        private WeaponData PickBotFirearm()
+        {
+            WeaponData[] firearms = GetFirearmCatalog();
+            return firearms[UnityEngine.Random.Range(0, Mathf.Min(4, firearms.Length))];
         }
 
         private void ClearAllBots()
