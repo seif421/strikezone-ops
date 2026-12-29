@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1412e4cae3122934da18bc561897aef0, type: 3}
+  m_Name: M4A1_Tactical
+  m_EditorClassIdentifier: Assembly-CSharp::Strikezone.Weapons.WeaponData
+  weaponId: m4a1
+  weaponName: M4A1 Tactical
+  packAPunchedName: M4A1 PHANTOM
+  category: 0
+  fireMode: 0
+  glbModelName: m4a1_tactical
+  damage: 32
+  headshotMultiplier: 1.6
+  range: 150
+  fireRateRpm: 760
+  pelletsPerShot: 1
+  magazineSize: 30
+  maxReserveAmmo: 180
+  reloadDuration: 2
+  hipSpreadDegrees: 2.1
+  adsSpreadDegrees: 0.22
+  moveSpreadPenalty: 1.6
+  crouchSpreadMultiplier: 0.72
+  verticalRecoilDegrees: 1.05
+  horizontalRecoilDegrees: 0.42
+  viewmodelKickback: 0.055
+  adsFov: 50
+  hasSniperScope: 0
+  wallBuyCost: 1400
+  ammoRefillCost: 700
+  bodyPrimaryColor: {r: 0.18, g: 0.2, b: 0.22, a: 1}
+  bodyAccentColor: {r: 0.32, g: 0.34, b: 0.36, a: 1}
+  proceduralScale: {x: 0.075, y: 0.14, z: 0.64}
+  hudSilhouette: {fileID: 21300000, guid: 19fb0a4be2d069e42929e4e01eaf94f0, type: 3}
+  modelPrefab: {fileID: -3436088830698586209, guid: 673a0fecbe8239f4ea26586f2d2f9eea, type: 3}
+  fireClip: {fileID: 8300000, guid: 92cd9ad5674fd4749a208b945ad7ec4c, type: 3}
+  reloadClip: {fileID: 8300000, guid: 25d64cb1c9ddfda40a2a915a0deb66ca, type: 3}
+  emptyClip: {fileID: 8300000, guid: 541a5fbe0e37af04f9fe290bbc4afb0e, type: 3}

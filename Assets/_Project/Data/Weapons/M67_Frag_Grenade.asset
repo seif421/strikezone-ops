@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1412e4cae3122934da18bc561897aef0, type: 3}
+  m_Name: M67_Frag_Grenade
+  m_EditorClassIdentifier: Assembly-CSharp::Strikezone.Weapons.WeaponData
+  weaponId: m67
+  weaponName: M67 Frag Grenade
+  packAPunchedName: M67 CLUSTER
+  category: 5
+  fireMode: 1
+  glbModelName: m67_frag_grenade
+  damage: 185
+  headshotMultiplier: 1.6
+  range: 7.5
+  fireRateRpm: 750
+  pelletsPerShot: 1
+  magazineSize: 1
+  maxReserveAmmo: 4
+  reloadDuration: 2
+  hipSpreadDegrees: 2.2
+  adsSpreadDegrees: 0.25
+  moveSpreadPenalty: 1.6
+  crouchSpreadMultiplier: 0.72
+  verticalRecoilDegrees: 1.1
+  horizontalRecoilDegrees: 0.45
+  viewmodelKickback: 0.055
+  adsFov: 52
+  hasSniperScope: 0
+  wallBuyCost: 1200
+  ammoRefillCost: 600
+  bodyPrimaryColor: {r: 0.18, g: 0.2, b: 0.22, a: 1}
+  bodyAccentColor: {r: 0.32, g: 0.34, b: 0.36, a: 1}
+  proceduralScale: {x: 0.08, y: 0.14, z: 0.62}
+  hudSilhouette: {fileID: 21300000, guid: 0cf4094a4549506438a74c4662743561, type: 3}
+  modelPrefab: {fileID: -6469060127801157527, guid: 61f833c7b0fe0bb49a47c39894b24f01, type: 3}
+  fireClip: {fileID: 8300000, guid: 5ea3323c03e284c4d90e32c051918b82, type: 3}
+  reloadClip: {fileID: 8300000, guid: 756aea20e2b166845a7dc179ad929d79, type: 3}
+  emptyClip: {fileID: 0}

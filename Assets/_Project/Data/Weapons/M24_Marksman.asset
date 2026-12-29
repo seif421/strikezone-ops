@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1412e4cae3122934da18bc561897aef0, type: 3}
+  m_Name: M24_Marksman
+  m_EditorClassIdentifier: Assembly-CSharp::Strikezone.Weapons.WeaponData
+  weaponId: m24
+  weaponName: M24 Marksman
+  packAPunchedName: M24 RAIL-REAPER
+  category: 3
+  fireMode: 1
+  glbModelName: m24_marksman
+  damage: 105
+  headshotMultiplier: 2.25
+  range: 260
+  fireRateRpm: 54
+  pelletsPerShot: 1
+  magazineSize: 5
+  maxReserveAmmo: 35
+  reloadDuration: 2.55
+  hipSpreadDegrees: 4.8
+  adsSpreadDegrees: 0.02
+  moveSpreadPenalty: 1.6
+  crouchSpreadMultiplier: 0.72
+  verticalRecoilDegrees: 3.9
+  horizontalRecoilDegrees: 0.35
+  viewmodelKickback: 0.055
+  adsFov: 18
+  hasSniperScope: 1
+  wallBuyCost: 1800
+  ammoRefillCost: 900
+  bodyPrimaryColor: {r: 0.18, g: 0.2, b: 0.22, a: 1}
+  bodyAccentColor: {r: 0.32, g: 0.34, b: 0.36, a: 1}
+  proceduralScale: {x: 0.075, y: 0.14, z: 0.82}
+  hudSilhouette: {fileID: 21300000, guid: 26c0eeae6709db141bd7e3347f9c700f, type: 3}
+  modelPrefab: {fileID: 4320017981220300118, guid: c6817c28c2ccb46488b2713869b66ee2, type: 3}
+  fireClip: {fileID: 8300000, guid: 2b888ad4679fc4d44b0ba06714b4a00d, type: 3}
+  reloadClip: {fileID: 8300000, guid: 4ab468255c7025441a76b59affc3dccc, type: 3}
+  emptyClip: {fileID: 8300000, guid: 541a5fbe0e37af04f9fe290bbc4afb0e, type: 3}

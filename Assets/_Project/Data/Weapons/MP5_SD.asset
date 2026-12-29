@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1412e4cae3122934da18bc561897aef0, type: 3}
+  m_Name: MP5_SD
+  m_EditorClassIdentifier: Assembly-CSharp::Strikezone.Weapons.WeaponData
+  weaponId: mp5sd
+  weaponName: MP5-SD
+  packAPunchedName: MP5-WRAITH
+  category: 1
+  fireMode: 0
+  glbModelName: mp5_sd
+  damage: 25
+  headshotMultiplier: 1.5
+  range: 95
+  fireRateRpm: 880
+  pelletsPerShot: 1
+  magazineSize: 32
+  maxReserveAmmo: 192
+  reloadDuration: 1.75
+  hipSpreadDegrees: 1.85
+  adsSpreadDegrees: 0.35
+  moveSpreadPenalty: 1.6
+  crouchSpreadMultiplier: 0.72
+  verticalRecoilDegrees: 0.82
+  horizontalRecoilDegrees: 0.5
+  viewmodelKickback: 0.055
+  adsFov: 56
+  hasSniperScope: 0
+  wallBuyCost: 1000
+  ammoRefillCost: 500
+  bodyPrimaryColor: {r: 0.18, g: 0.2, b: 0.22, a: 1}
+  bodyAccentColor: {r: 0.32, g: 0.34, b: 0.36, a: 1}
+  proceduralScale: {x: 0.07, y: 0.13, z: 0.48}
+  hudSilhouette: {fileID: 21300000, guid: 8d29cd4d099d5b64f97c1479036769aa, type: 3}
+  modelPrefab: {fileID: 8828978852106988427, guid: 471e394e0f30ead4aa31eafc5b9c93b7, type: 3}
+  fireClip: {fileID: 8300000, guid: 2276096359744c647bbf413a24a75898, type: 3}
+  reloadClip: {fileID: 8300000, guid: 25d64cb1c9ddfda40a2a915a0deb66ca, type: 3}
+  emptyClip: {fileID: 8300000, guid: 541a5fbe0e37af04f9fe290bbc4afb0e, type: 3}

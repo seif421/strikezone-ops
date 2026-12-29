@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1412e4cae3122934da18bc561897aef0, type: 3}
+  m_Name: M1911_Tactical
+  m_EditorClassIdentifier: Assembly-CSharp::Strikezone.Weapons.WeaponData
+  weaponId: m1911
+  weaponName: M1911 Tactical
+  packAPunchedName: M1911 MUSTANG
+  category: 4
+  fireMode: 1
+  glbModelName: m1911_tactical
+  damage: 38
+  headshotMultiplier: 1.75
+  range: 85
+  fireRateRpm: 390
+  pelletsPerShot: 1
+  magazineSize: 8
+  maxReserveAmmo: 64
+  reloadDuration: 1.35
+  hipSpreadDegrees: 1.75
+  adsSpreadDegrees: 0.32
+  moveSpreadPenalty: 1.6
+  crouchSpreadMultiplier: 0.72
+  verticalRecoilDegrees: 1.45
+  horizontalRecoilDegrees: 0.35
+  viewmodelKickback: 0.055
+  adsFov: 60
+  hasSniperScope: 0
+  wallBuyCost: 500
+  ammoRefillCost: 250
+  bodyPrimaryColor: {r: 0.18, g: 0.2, b: 0.22, a: 1}
+  bodyAccentColor: {r: 0.32, g: 0.34, b: 0.36, a: 1}
+  proceduralScale: {x: 0.055, y: 0.11, z: 0.24}
+  hudSilhouette: {fileID: 21300000, guid: 8702d8b0810c93942a9a205503676f30, type: 3}
+  modelPrefab: {fileID: 2764220370408304598, guid: 27d85ef8fcbe0424eb53a3ae4db4fe5c, type: 3}
+  fireClip: {fileID: 8300000, guid: 33a2a21cc1027a245b0281dcc3e2aced, type: 3}
+  reloadClip: {fileID: 8300000, guid: 327a3c166e0510546bfef6178707e8c9, type: 3}
+  emptyClip: {fileID: 8300000, guid: 541a5fbe0e37af04f9fe290bbc4afb0e, type: 3}
