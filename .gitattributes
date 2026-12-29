@@ -21,7 +21,8 @@
 *.ttf filter=lfs diff=lfs merge=lfs -text
 *.otf filter=lfs diff=lfs merge=lfs -text
 
-# Keep WebGL deployment artifacts out of Git LFS so Vercel GitHub builds serve real binaries instead of LFS pointers
-web-portal/public/game/** -filter -diff -merge -text
+# Keep Web Portal & WebGL deployment artifacts out of Git LFS so Vercel GitHub builds serve real binaries instead of LFS pointers
+web-portal/public/** -filter -diff -merge -text
+
 
 
